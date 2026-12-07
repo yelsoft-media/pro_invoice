@@ -1,26 +1,59 @@
-# Pro Invoice V2
+# Pro Invoice
 
-Local invoice manager built with Vite, React, TypeScript, Tailwind CSS, and jsPDF.
+Aplicación web para gestionar facturas, clientes y contratistas desde el navegador. Incluye captura de firmas y generación de documentos PDF.
 
-## Features
+## Funcionalidades
 
-- Create and manage invoices, customers, and contractors.
-- Save data locally in the browser with recovery-safe defaults.
-- Capture worker and customer signatures on canvas.
-- Generate downloadable PDF invoices.
-- Configure default currency, tax rate, and payment terms.
+- Crear y administrar facturas, clientes y contratistas.
+- Capturar firmas de clientes y trabajadores mediante canvas.
+- Descargar facturas en PDF con jsPDF.
+- Configurar moneda, tasa de impuesto y condiciones de pago.
+- Conservar los datos localmente con `localStorage`.
 
-## Run Locally
+## Tecnologías
 
-Prerequisite: Node.js.
+React 19, TypeScript, Vite 6, Tailwind CSS 4 y jsPDF.
+
+## Puesta en marcha
+
+Con Node.js y npm instalados:
 
 ```bash
-npm install
+git clone https://github.com/yelsoft-media/pro_invoice.git
+cd pro_invoice
+npm ci
 npm run dev
 ```
 
-Open the local URL printed by Vite.
+Abre la URL indicada por Vite. El script de desarrollo utiliza el puerto 3000 y escucha en todas las interfaces de red.
 
-## Notes
+## Comandos
 
-This app stores data in browser `localStorage`. It does not send emails or sync to a server.
+| Comando | Función |
+|---|---|
+| `npm run dev` | Iniciar el servidor de desarrollo |
+| `npm run build` | Generar la aplicación en `dist/` |
+| `npm run preview` | Previsualizar la compilación |
+| `npm run lint` | Comprobar tipos con TypeScript |
+
+## Almacenamiento
+
+La aplicación guarda la información en el navegador y origen donde se utiliza. No incluye envío de correo ni sincronización con un servidor. Borrar los datos del sitio, cambiar de navegador o utilizar otro origen puede dejar la información anterior fuera de acceso; conserva por separado los documentos que necesites.
+
+## Organización
+
+| Ruta | Contenido |
+|---|---|
+| `src/App.tsx` | Aplicación principal |
+| `src/components/` | Formularios, listado, detalle, clientes y configuración |
+| `src/types.ts` | Tipos de datos |
+| `src/utils.ts` | Funciones auxiliares |
+| `vite.config.ts` | Configuración de Vite |
+
+## Publicación
+
+Ejecuta `npm run build` y publica el contenido de `dist/` en un alojamiento estático. La persistencia seguirá siendo local a cada navegador.
+
+## Mantenimiento
+
+Proyecto mantenido por [Yelsoft Media](https://github.com/yelsoft-media).
