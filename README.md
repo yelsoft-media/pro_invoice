@@ -54,6 +54,6 @@ La aplicación guarda la información en el navegador y origen donde se utiliza.
 
 Ejecuta `npm run build` y publica el contenido de `dist/` en un alojamiento estático. La persistencia seguirá siendo local a cada navegador.
 
-## Mantenimiento
+## Créditos
 
-Proyecto mantenido por [Yelsoft Media](https://github.com/yelsoft-media).
+Desarrollado por [Yelsoft Media Studios](https://github.com/yelsoft-media).
